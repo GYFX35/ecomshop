@@ -8,6 +8,7 @@ import FBIGame from './FBIGame';
 import SupplyChainPlatform from './SupplyChainPlatform';
 import Marketplace from './Marketplace';
 import OfficialAssistance from './OfficialAssistance';
+import EcommerceSaaS from './EcommerceSaaS';
 
 function App() {
   const [view, setView] = useState('marketplace');
@@ -21,6 +22,7 @@ function App() {
         </div>
         <nav>
           <button className={view === 'marketplace' ? 'active' : ''} onClick={() => setView('marketplace')}>Marketplace</button>
+          <button className={view === 'ecommerce-saas' ? 'active' : ''} onClick={() => setView('ecommerce-saas')}>AI E-Commerce</button>
           <button className={view === 'scam' ? 'active' : ''} onClick={() => setView('scam')}>Scam Analyzer</button>
           <button className={view === 'fake-news' ? 'active' : ''} onClick={() => setView('fake-news')}>Fake News</button>
           <button className={view === 'ai-content' ? 'active' : ''} onClick={() => setView('ai-content')}>AI Content</button>
@@ -32,6 +34,7 @@ function App() {
       </header>
       <main>
         {view === 'marketplace' && <Marketplace setView={setView} />}
+        {view === 'ecommerce-saas' && <EcommerceSaaS />}
         {view === 'scam' && <ScamAnalyzer />}
         {view === 'fake-news' && <FakeNewsAnalyzer />}
         {view === 'ai-content' && <AIContentDetector />}

@@ -28,6 +28,14 @@ An immersive Augmented Reality (AR) training simulation built with Three.js and 
 ### 📦 Logistics Digital Twin
 A 3D warehouse simulation featuring blockchain-backed logistics tracking and IoT-driven anomaly detection. It includes an Incoterms 2020 navigator and AI route optimization tools.
 
+### 🧠 AI E-Commerce & Dropshipping SaaS
+An AI-powered dashboard integrated with dropshipping capabilities:
+- **Hot Products Finder:** Identifies trending items via real-time AI engagement indexes.
+- **AI Product Copywriter:** Instantly drafts landing page content, SEO keywords, and ad hooks for target niches under multiple branding voices (Persuasive, Professional, Excited, Minimalist).
+- **Pricing & Profit Optimizer:** Models product wholesale costs, shipping charges, and competitor pricing to simulate conversion rates (CR) and estimate monthly net profit.
+- **Review Intelligence & Defect Detector:** Automatically screens user feedback to identify product defects (e.g., shipping delays, fragile items) and alerts of supplier contract risk.
+- **Web3 Blockchain Sync Audit:** Uses decentralized ledger simulations to audit-trail product imports, synchronization queues, and parameter configurations.
+
 ### 🛡️ Official Assistance Tools
 Integrated support modules for official entities:
 - **Police**: Emergency dispatch, secure incident reporting, and forensic analysis.

@@ -2,6 +2,12 @@ import React from 'react';
 
 const tools = [
   {
+    id: 'ecommerce-saas',
+    name: 'AI E-Commerce SaaS',
+    description: 'Find viral products, generate high-converting ad copy, optimize prices, analyze review sentiments, and synchronize stores seamlessly.',
+    icon: '🧠'
+  },
+  {
     id: 'scam',
     name: 'Scam Analyzer',
     description: 'Heuristic-based detection for phishing and fraudulent messages.',

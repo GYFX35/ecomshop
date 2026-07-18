@@ -1,0 +1,72 @@
+[
+  {
+    "id": "prod-101",
+    "name": "Smart Self-Cleaning Water Bottle",
+    "category": "Fitness & Outdoor",
+    "wholesale_price": 14.50,
+    "suggested_retail_price": 39.99,
+    "supplier": "HydroClean Tech Co.",
+    "shipping_cost": 4.20,
+    "shipping_time_days": 8,
+    "inventory_available": 1250,
+    "ai_trend_score": 94,
+    "demand_growth": "+22% MoM",
+    "niche": "Eco-friendly Fitness"
+  },
+  {
+    "id": "prod-102",
+    "name": "Ergonomic Memory Foam Lumbar Support",
+    "category": "Home Office",
+    "wholesale_price": 8.10,
+    "suggested_retail_price": 24.99,
+    "supplier": "ComfortZone Mfg.",
+    "shipping_cost": 3.80,
+    "shipping_time_days": 10,
+    "inventory_available": 850,
+    "ai_trend_score": 88,
+    "demand_growth": "+15% MoM",
+    "niche": "Work From Home"
+  },
+  {
+    "id": "prod-103",
+    "name": "RGB LED Smart Sunset Projection Lamp",
+    "category": "Home Decor",
+    "wholesale_price": 4.50,
+    "suggested_retail_price": 19.99,
+    "supplier": "AuraLite Electronics",
+    "shipping_cost": 2.90,
+    "shipping_time_days": 7,
+    "inventory_available": 3200,
+    "ai_trend_score": 97,
+    "demand_growth": "+45% MoM",
+    "niche": "TikTok Viral Decor"
+  },
+  {
+    "id": "prod-104",
+    "name": "Portable Pet Hair Remover Brush",
+    "category": "Pet Supplies",
+    "wholesale_price": 2.10,
+    "suggested_retail_price": 12.99,
+    "supplier": "FurFree Products",
+    "shipping_cost": 1.50,
+    "shipping_time_days": 12,
+    "inventory_available": 5000,
+    "ai_trend_score": 91,
+    "demand_growth": "+18% MoM",
+    "niche": "Pet Owners"
+  },
+  {
+    "id": "prod-105",
+    "name": "Ultra-Thin Wireless Charging Pad",
+    "category": "Consumer Electronics",
+    "wholesale_price": 6.80,
+    "suggested_retail_price": 21.99,
+    "supplier": "VoltCharge Ltd.",
+    "shipping_cost": 2.50,
+    "shipping_time_days": 6,
+    "inventory_available": 1900,
+    "ai_trend_score": 85,
+    "demand_growth": "+8% MoM",
+    "niche": "Minimalist Accessories"
+  }
+]
