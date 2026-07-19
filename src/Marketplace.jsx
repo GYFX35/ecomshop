@@ -54,10 +54,10 @@ const tools = [
 export default function Marketplace({ setView }) {
   return (
     <div className="marketplace-container">
-      <section className="hero">
-        <h1>Global Security Marketplace</h1>
+      <section className="hero" style={{ borderLeft: '5px solid #00ff00' }}>
+        <h1>E-Commerce Merchant Trust & Ops Hub</h1>
         <p className="official-domain">Official Domain: <strong>global-security-platform.com</strong></p>
-        <p>The centralized hub for your digital protection needs. Secure your communication, verify your data, and optimize your logistics with our AI-powered suite.</p>
+        <p>The consolidated workstation for digital merchants and dropshippers. Secure your storefront transactions, optimize product sales, and audit-trail logistics securely using decentralized ledgers.</p>
       </section>
 
       <div className="tool-grid">

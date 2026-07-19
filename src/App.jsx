@@ -11,24 +11,24 @@ import OfficialAssistance from './OfficialAssistance';
 import EcommerceSaaS from './EcommerceSaaS';
 
 function App() {
-  const [view, setView] = useState('marketplace');
+  const [view, setView] = useState('ecommerce-saas');
 
   return (
     <div className="App">
       <header className="App-header">
-        <div className="header-content" onClick={() => setView('marketplace')} style={{ cursor: 'pointer' }}>
-          <h1>Global Security Platform</h1>
-          <span className="official-badge">OFFICIAL</span>
+        <div className="header-content" onClick={() => setView('ecommerce-saas')} style={{ cursor: 'pointer' }}>
+          <h1>AI E-Commerce & Dropshipping SaaS</h1>
+          <span className="official-badge" style={{ background: '#00ff00', color: '#1c1e22' }}>PLATFORM ACTIVE</span>
         </div>
         <nav>
-          <button className={view === 'marketplace' ? 'active' : ''} onClick={() => setView('marketplace')}>Marketplace</button>
-          <button className={view === 'ecommerce-saas' ? 'active' : ''} onClick={() => setView('ecommerce-saas')}>AI E-Commerce</button>
+          <button className={view === 'ecommerce-saas' ? 'active' : ''} onClick={() => setView('ecommerce-saas')}>Dashboard</button>
+          <button className={view === 'marketplace' ? 'active' : ''} onClick={() => setView('marketplace')}>Merchant Tools</button>
           <button className={view === 'scam' ? 'active' : ''} onClick={() => setView('scam')}>Scam Analyzer</button>
           <button className={view === 'fake-news' ? 'active' : ''} onClick={() => setView('fake-news')}>Fake News</button>
           <button className={view === 'ai-content' ? 'active' : ''} onClick={() => setView('ai-content')}>AI Content</button>
           <button className={view === 'fake-content' ? 'active' : ''} onClick={() => setView('fake-content')}>Fake Content</button>
           <button className={view === 'fbi-game' ? 'active' : ''} onClick={() => setView('fbi-game')}>FBI Game</button>
-          <button className={view === 'supply-chain' ? 'active' : ''} onClick={() => setView('supply-chain')}>Supply Chain</button>
+          <button className={view === 'supply-chain' ? 'active' : ''} onClick={() => setView('supply-chain')}>Logistics Twin</button>
           <button className={view === 'assistance' ? 'active' : ''} onClick={() => setView('assistance')}>Official Assistance</button>
         </nav>
       </header>
